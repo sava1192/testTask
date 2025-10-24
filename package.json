@@ -1,0 +1,16 @@
+{
+  "name": "orotest2",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "7.1.12"
+  },
+  "dependencies": {
+    "backbone": "1.6.1",
+    "jquery": "3.7.1"
+  }
+}
