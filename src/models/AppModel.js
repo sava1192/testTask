@@ -7,6 +7,13 @@ const AppModel = Backbone.Model.extend({
         collapse: []
     },
 
+    initialize: function(options) {
+        // select first item by default
+        this.set('menu', options.menus[0].id)
+        this.set('tab', options.menus[0].tabs[0].id)
+        this.set('collapse', options.menus[0].tabs[0].collapse.map(collapse => collapse.id))
+    },
+
     toggleCollapse: function(collapseId) {
         const collapseSet = new Set(this.get('collapse'))
         collapseSet.has(collapseId)
