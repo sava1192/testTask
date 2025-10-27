@@ -4,6 +4,7 @@ import template from './AppView.hbs?raw'
 import './AppView.css'
 
 import MenuView from '../components/menu/MenuView'
+import TabsView from '../components/tabs/TabsView'
 
 const AppView = Backbone.View.extend({
     el: '#app',
@@ -13,9 +14,10 @@ const AppView = Backbone.View.extend({
         this.menus = options.menus
         this.render()
         new MenuView({ model: this.model, menus: this.menus, el: this.el.querySelector('#menu') })
+        new TabsView({ model: this.model, menus: this.menus, el: this.el.querySelector('#tabs') })
     },
     render: function() {
-        this.el.innerHTML = this.template({ menus: this.menus,  })
+        this.el.innerHTML = this.template({ menus: this.menus })
         return this
     }
 })

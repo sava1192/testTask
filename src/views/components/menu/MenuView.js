@@ -16,7 +16,13 @@ const MenuView = Backbone.View.extend({
     },
     onMenuItemClick: function(event) {
         event.preventDefault()
-        this.model.set('menu', parseInt(event.currentTarget.dataset.id))
+        const menuId = parseInt(event.currentTarget.dataset.id)
+        const menu = this.menus.find(menu => menu.id === menuId)
+        this.model.set('menu', menuId)
+        if (menu.tabs.length > 0) {
+            // select first tab by default
+            this.model.set('tab', menu.tabs[0].id)
+        }
         this.render()
     },
     render: function() {

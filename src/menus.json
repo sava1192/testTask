@@ -19,6 +19,11 @@
                             "content": "Lorem ipsum 2"
                         }
                     ]
+                },
+                {
+                    "name": "Tab 2",
+                    "id": 2,
+                    "collapse": []
                 }
             ]   
         },
@@ -27,16 +32,16 @@
             "id": 2,
             "tabs": [
                 {
-                    "name": "Tab 2",
-                    "id": 2,
+                    "name": "Tab 3",
+                    "id": 3,
                     "collapse": [
                         {"id": 1, "name": "Collapse 1", "content": "Lorem ipsum 1"},
                         {"id": 2, "name": "Collapse 2", "content": "Lorem ipsum 2"}
                     ]
                 },
                 {
-                    "name": "Tab 3",
-                    "id": 3,
+                    "name": "Tab 4",
+                    "id": 4,
                     "collapse": []
                 }
             ]
