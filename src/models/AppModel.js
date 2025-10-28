@@ -9,7 +9,7 @@ const AppModel = Backbone.Model.extend({
 
     initialize: function(options) {
         this.menus = options.menus // immutable, don't listen to changes
-        this.selectMenu(options.menus[0].id)
+        this.selectMenu(options.menus[0].id) // select first item by default
     },
 
     toggleCollapse: function(collapseId) {
