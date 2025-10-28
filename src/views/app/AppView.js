@@ -12,14 +12,13 @@ const AppView = Backbone.View.extend({
     template: Handlebars.compile(template),
     initialize: function(options) {
         this.model = options.model
-        this.menus = options.menus
         this.render()
-        new MenuView({ model: this.model, menus: this.menus, el: this.el.querySelector('#menu') })
-        new TabsView({ model: this.model, menus: this.menus, el: this.el.querySelector('#tabs') })
-        new ContentView({ model: this.model, menus: this.menus, el: this.el.querySelector('#content') })
+        new MenuView({ model: this.model, el: this.el.querySelector('#menu') })
+        new TabsView({ model: this.model, el: this.el.querySelector('#tabs') })
+        new ContentView({ model: this.model, el: this.el.querySelector('#content') })
     },
     render: function() {
-        this.el.innerHTML = this.template({ menus: this.menus })
+        this.el.innerHTML = this.template({ menus: this.model.menus })
         return this
     }
 })

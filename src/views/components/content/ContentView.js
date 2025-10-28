@@ -10,7 +10,6 @@ const ContentView = Backbone.View.extend({
     },
     initialize: function(options) {
         this.model = options.model
-        this.menus = options.menus
         this.listenTo(this.model, 'change:tab', this.render)
         this.listenTo(this.model, 'change:collapse', this.render)
         this.render()
@@ -20,7 +19,7 @@ const ContentView = Backbone.View.extend({
     },
     render: function() {
         const selectedMenuId = this.model.get('menu')
-        const menu = this.menus.find(menu => menu.id === selectedMenuId)
+        const menu = this.model.menus.find(menu => menu.id === selectedMenuId)
         const tab = menu.tabs.find(tab => tab.id === this.model.get('tab'))
         const collapseToRender = tab.collapse.map(collapse => ({
             ...collapse,
