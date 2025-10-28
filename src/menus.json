@@ -10,12 +10,12 @@
                     "collapse": [
                         {
                             "id": 1,
-                            "name": "Collapse 1",
+                            "name": "Collapse 1.1",
                             "content": "Lorem ipsum"
                         },
                         {
                             "id": 2,
-                            "name": "Collapse 2",
+                            "name": "Collapse 1.2",
                             "content": "Lorem ipsum 2"
                         }
                     ]
@@ -35,8 +35,8 @@
                     "name": "Tab 3",
                     "id": 3,
                     "collapse": [
-                        {"id": 1, "name": "Collapse 1", "content": "Lorem ipsum 1"},
-                        {"id": 2, "name": "Collapse 2", "content": "Lorem ipsum 2"}
+                        {"id": 3, "name": "Collapse 2.3.1", "content": "Lorem ipsum 1"},
+                        {"id": 4, "name": "Collapse 2.3.2", "content": "Lorem ipsum 2"}
                     ]
                 },
                 {

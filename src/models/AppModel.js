@@ -8,10 +8,8 @@ const AppModel = Backbone.Model.extend({
     },
 
     initialize: function(options) {
-        // select first item by default
-        this.set('menu', options.menus[0].id)
-        this.set('tab', options.menus[0].tabs[0].id)
-        this.set('collapse', options.menus[0].tabs[0].collapse.map(collapse => collapse.id))
+        this.menus = options.menus // immutable, don't listen to changes
+        this.selectMenu(options.menus[0].id)
     },
 
     toggleCollapse: function(collapseId) {
@@ -20,6 +18,21 @@ const AppModel = Backbone.Model.extend({
             ? collapseSet.delete(collapseId)
             : collapseSet.add(collapseId)
         this.set('collapse', Array.from(collapseSet))
+    },
+
+    selectTab: function(tabId) {
+        this.set({
+            tab: tabId,
+            collapse: []
+        })
+    },
+
+    selectMenu: function(menuId) {
+        this.set({
+            menu: menuId,
+            tab: this.menus.find(menu => menu.id === menuId).tabs[0].id,
+            collapse: []
+        })
     }
 })
 

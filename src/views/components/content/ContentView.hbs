@@ -1,0 +1,15 @@
+{{#each collapse}}
+    <div class="collapse-item {{#if collapsed}}collapsed{{/if}}" data-id="{{id}}">
+        <div class="collapse-item-header flex row">
+            <h3>{{name}}</h3>
+            <button class="collapse-item-header-button">
+                <i class="fa-solid fa-chevron-down">^</i>
+            </button>
+        </div>
+        {{#unless collapsed}}
+            <div class="collapse-item-content">
+                <p>{{content}}</p>
+            </div>
+        {{/unless}}
+    </div>
+{{/each}}

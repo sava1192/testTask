@@ -11,18 +11,15 @@ const TabsView = Backbone.View.extend({
     },
     initialize: function(options) {
         this.model = options.model
-        this.menus = options.menus
         this.listenTo(this.model, 'change:tab', this.render)
         this.render()
     },
     onTabItemClick: function(event) {
-        event.preventDefault()
-        this.model.set('tab', parseInt(event.currentTarget.dataset.id))
-        this.render()
+        this.model.selectTab(parseInt(event.currentTarget.dataset.id))
     },
     render: function() {
         const selectedMenuId = this.model.get('menu')
-        const selectedMenu = this.menus.find(menu => menu.id === selectedMenuId)
+        const selectedMenu = this.model.menus.find(menu => menu.id === selectedMenuId)
         this.el.innerHTML = this.template({
             tabs: selectedMenu.tabs.map(tab => ({
                 ...tab,
