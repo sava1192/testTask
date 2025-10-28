@@ -15,7 +15,7 @@ const ContentView = Backbone.View.extend({
         this.render()
     },
     onCollapseItemHeaderClick: function(event) {
-        this.model.toggleCollapse(parseInt(event.currentTarget.parentNode.dataset.id))
+        this.model.toggleCollapse(event.currentTarget.parentNode.dataset.id)
     },
     render: function() {
         const selectedMenuId = this.model.get('menu')

@@ -15,7 +15,7 @@ const MenuView = Backbone.View.extend({
         this.render()
     },
     onMenuItemClick: function(event) {
-        this.model.selectMenu(parseInt(event.currentTarget.dataset.id))
+        this.model.selectMenu(event.currentTarget.dataset.id)
     },
     render: function() {
         const selectedMenuId = this.model.get('menu')

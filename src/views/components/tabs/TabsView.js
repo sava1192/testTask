@@ -15,7 +15,7 @@ const TabsView = Backbone.View.extend({
         this.render()
     },
     onTabItemClick: function(event) {
-        this.model.selectTab(parseInt(event.currentTarget.dataset.id))
+        this.model.selectTab(event.currentTarget.dataset.id)
     },
     render: function() {
         const selectedMenuId = this.model.get('menu')

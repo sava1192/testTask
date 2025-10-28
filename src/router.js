@@ -15,17 +15,12 @@ const AppRouter = Backbone.Router.extend({
 
     onRoute(menu, tab, query) {
         const params = new URLSearchParams(query);
-        const collapseIds = (params.get('collapse') || '')
+        const collapse = (params.get('collapse') || '')
             .split(',')
             .filter(Boolean)
-            .map(id => parseInt(id));
 
         this.isNavigatingFromRoute = true;
-        this.model.set({
-            menu: parseInt(menu),
-            tab: parseInt(tab),
-            collapse: collapseIds
-        });
+        this.model.set({menu, tab, collapse});
         this.isNavigatingFromRoute = false;
     },
 
