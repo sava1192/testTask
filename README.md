@@ -16,3 +16,23 @@ The application opens at `http://localhost:8080`
 - **AppModel** - Central state management (`src/models/AppModel.js`)
 - **AppRouter** - URL routing and history synchronization (`src/router.js`)
 - **Views** - Modular components (MenuView, TabsView, ContentView)
+
+## Testing
+
+The project uses [Vitest](https://vitest.dev/) for testing. Test files are located alongside their source files with the `.test.js` extension.
+
+### Running Tests
+
+```bash
+# Run tests once
+npm test
+# Run tests in watch mode
+npm run test:watch
+# Run tests with coverage report
+npm run test:coverage
+```
+### Test Structure
+
+- **Model Tests** - Test state management logic (`src/models/AppModel.test.js`)
+- **Router Tests** - Test URL routing and navigation (`src/router.test.js`)
+- **View Tests** - Test component rendering and interactions in corresponding folders
