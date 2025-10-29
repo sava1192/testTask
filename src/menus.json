@@ -1,105 +1,165 @@
 {
-    "menus": [
+  "menus": [
+    {
+      "name": "Products",
+      "id": "products",
+      "tabs": [
         {
-            "name": "Products",
-            "id": "products",
-            "tabs": [
-                {
-                    "name": "Product A",
-                    "id": "product-a",
-                    "collapse": [
-                        {
-                            "id": "dimentions",
-                            "name": "Dimentions",
-                            "content": "Length: 100cm, Width: 50cm, Height: 30cm"
-                        },
-                        {
-                            "id": "weight",
-                            "name": "Weight",
-                            "content": "10kg"
-                        }
-                    ]
-                },
-                {
-                    "name": "Product B",
-                    "id": "product-b",
-                    "collapse": [
-                        {
-                            "id": "dimentions",
-                            "name": "Dimentions",
-                            "content": "Length: 200cm, Width: 100cm, Height: 60cm"
-                        },
-                        {
-                            "id": "weight",
-                            "name": "Weight",
-                            "content": "20kg"
-                        }
-                    ]
-                }
-            ]   
+          "name": "Product A",
+          "id": "product-a",
+          "collapse": [
+            {
+              "id": "dimentions",
+              "name": "Dimentions",
+              "content": "Length: 100cm, Width: 50cm, Height: 30cm"
+            },
+            {
+              "id": "weight",
+              "name": "Weight",
+              "content": "10kg"
+            }
+          ]
         },
         {
-            "name": "Customers",
-            "id": "customers",
-            "tabs": [
-                {
-                    "name": "General",
-                    "id": "general",
-                    "collapse": [
-                        {"id": "john-doe", "name": "John Doe", "content": "John Doe is a great customer"},
-                        {"id": "jane-smith", "name": "Jane Smith", "content": "Jane Smith is a great customer"},
-                        {"id": "jim-beam", "name": "Jim Beam", "content": "Jim Beam is a great customer"}
-                    ]
-                },
-                {
-                    "name": "Address",
-                    "id": "address",
-                    "collapse": [
-                        {"id": "123 Main St", "name": "Main Street", "content": "123 Main St, Anytown, USA"},
-                        {"id": "456 Main St", "name": "Second Street", "content": "456 Main St, Anytown, USA"},
-                        {"id": "789 Main St", "name": "Third Street", "content": "789 Main St, Anytown, USA"}
-                    ]
-                },
-                {
-                    "name": "Orders",
-                    "id": "orders",
-                    "collapse": [
-                        {"id": "o1", "name": "Order 1", "content": "John Doe ordered 10 products A"},
-                        {"id": "o2", "name": "Order 2", "content": "Jane Smith ordered 5 products B"},
-                        {"id": "o3", "name": "Order 3", "content": "Jim Beam ordered 15 products A"}
-                    ]
-                }
-            ]
-        },
-        {
-            "name": "Orders",
-            "id": "orders",
-            "tabs": [
-                {
-                    "name": "All Orders",
-                    "id": "orders-general",
-                    "collapse": [
-                        {"id": "o1", "name": "Order 1", "content": "John Doe ordered 10 products A"},
-                        {"id": "o2", "name": "Order 2", "content": "Jane Smith ordered 5 products B"},
-                        {"id": "o3", "name": "Order 3", "content": "Jim Beam ordered 15 products A"}
-                    ]
-                }
-            ]
-        },
-        {
-            "name": "News",
-            "id": "news",
-            "tabs": [
-                {
-                    "name": "News Tab",
-                    "id": "news-general",
-                    "collapse": [
-                        {"id": "n1", "name": "News 1", "content": "News 1 is a great news"},
-                        {"id": "n2", "name": "News 2", "content": "News 2 is a great news"},
-                        {"id": "n3", "name": "News 3", "content": "News 3 is a great news"}
-                    ]
-                }
-            ]
+          "name": "Product B",
+          "id": "product-b",
+          "collapse": [
+            {
+              "id": "dimentions",
+              "name": "Dimentions",
+              "content": "Length: 200cm, Width: 100cm, Height: 60cm"
+            },
+            {
+              "id": "weight",
+              "name": "Weight",
+              "content": "20kg"
+            }
+          ]
         }
-    ]
+      ]
+    },
+    {
+      "name": "Customers",
+      "id": "customers",
+      "tabs": [
+        {
+          "name": "General",
+          "id": "general",
+          "collapse": [
+            {
+              "id": "john-doe",
+              "name": "John Doe",
+              "content": "John Doe is a great customer"
+            },
+            {
+              "id": "jane-smith",
+              "name": "Jane Smith",
+              "content": "Jane Smith is a great customer"
+            },
+            {
+              "id": "jim-beam",
+              "name": "Jim Beam",
+              "content": "Jim Beam is a great customer"
+            }
+          ]
+        },
+        {
+          "name": "Address",
+          "id": "address",
+          "collapse": [
+            {
+              "id": "123 Main St",
+              "name": "Main Street",
+              "content": "123 Main St, Anytown, USA"
+            },
+            {
+              "id": "456 Main St",
+              "name": "Second Street",
+              "content": "456 Main St, Anytown, USA"
+            },
+            {
+              "id": "789 Main St",
+              "name": "Third Street",
+              "content": "789 Main St, Anytown, USA"
+            }
+          ]
+        },
+        {
+          "name": "Orders",
+          "id": "orders",
+          "collapse": [
+            {
+              "id": "o1",
+              "name": "Order 1",
+              "content": "John Doe ordered 10 products A"
+            },
+            {
+              "id": "o2",
+              "name": "Order 2",
+              "content": "Jane Smith ordered 5 products B"
+            },
+            {
+              "id": "o3",
+              "name": "Order 3",
+              "content": "Jim Beam ordered 15 products A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Orders",
+      "id": "orders",
+      "tabs": [
+        {
+          "name": "All Orders",
+          "id": "orders-general",
+          "collapse": [
+            {
+              "id": "o1",
+              "name": "Order 1",
+              "content": "John Doe ordered 10 products A"
+            },
+            {
+              "id": "o2",
+              "name": "Order 2",
+              "content": "Jane Smith ordered 5 products B"
+            },
+            {
+              "id": "o3",
+              "name": "Order 3",
+              "content": "Jim Beam ordered 15 products A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "News",
+      "id": "news",
+      "tabs": [
+        {
+          "name": "News Tab",
+          "id": "news-general",
+          "collapse": [
+            {
+              "id": "n1",
+              "name": "News 1",
+              "content": "News 1 is a great news"
+            },
+            {
+              "id": "n2",
+              "name": "News 2",
+              "content": "News 2 is a great news"
+            },
+            {
+              "id": "n3",
+              "name": "News 3",
+              "content": "News 3 is a great news"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

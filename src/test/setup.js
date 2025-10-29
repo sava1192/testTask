@@ -1,7 +1,7 @@
-import { afterEach } from 'vitest';
+import { afterEach } from 'vitest'
 
 // Cleanup after each test case
 afterEach(() => {
   // Clear any DOM content
-  document.body.innerHTML = '';
-});
+  document.body.innerHTML = ''
+})
