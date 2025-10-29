@@ -1,7 +1,7 @@
 import Backbone from 'backbone'
 import Handlebars from 'handlebars'
 import template from './AppView.hbs?raw'
-import './AppView.css'
+import './common.css'
 
 import MenuView from '../components/menu/MenuView'
 import TabsView from '../components/tabs/TabsView'

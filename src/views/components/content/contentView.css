@@ -1,0 +1,52 @@
+.chevron {
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 8px solid var(--color-primary);
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+.chevron::before {
+    content: '';
+    position: absolute;
+    top: 1px;
+    left: -4px;
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-bottom: 7px solid var(--color-lighter);
+}
+
+.chevron::after {
+    content: '';
+    position: absolute;
+    top: 8px;
+    left: -5px;
+    width: 10px;
+    height: 1px;
+    background-color: var(--color-primary);
+}
+
+.collapsed .chevron {
+    transform: rotate(-180deg);
+}
+
+.collapse-item-header {
+    align-items: center;
+    border-top: 1px solid var(--color-primary);
+    border-bottom: 1px solid var(--color-primary);
+}
+
+.collapse-item:first-child .collapse-item-header {
+    border-top: none;
+}
+.collapse-item.collapsed .collapse-item-header {
+    border-bottom: none;
+}
+
+.collapse-item-content {
+    font-size: 12px;
+}

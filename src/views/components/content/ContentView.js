@@ -1,6 +1,7 @@
 import Backbone from 'backbone'
 import Handlebars from 'handlebars'
 import template from './ContentView.hbs?raw'
+import './contentView.css'
 
 const ContentView = Backbone.View.extend({
     el: '#content',

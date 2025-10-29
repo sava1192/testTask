@@ -1,7 +1,6 @@
 import Backbone from 'backbone'
 import Handlebars from 'handlebars'
 import template from './MenuView.hbs?raw'
-import './menuView.css'
 
 const MenuView = Backbone.View.extend({
     el: '#menu',

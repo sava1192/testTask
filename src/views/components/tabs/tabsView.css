@@ -1,3 +1,5 @@
-.tab-item.selected {
-    background-color: lightgray;
+.tab-item {
+    border-top-left-radius: var(--space-1);
+    border-top-right-radius: var(--space-1);
+    border-bottom: none;
 }
