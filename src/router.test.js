@@ -47,17 +47,17 @@ describe('AppRouter', () => {
     })
 
     it('should parse collapse query parameter', () => {
-      router.onRoute('products', 'product-a', '?collapse=dimentions,weight')
+      router.onRoute('products', 'product-a', 'collapse=dimentions,weight')
       expect(model.get('collapse')).toEqual(['dimentions', 'weight'])
     })
 
     it('should handle empty collapse parameter', () => {
-      router.onRoute('products', 'product-a', '?collapse=')
+      router.onRoute('products', 'product-a', 'collapse=')
       expect(model.get('collapse')).toEqual([])
     })
 
     it('should handle single collapse id', () => {
-      router.onRoute('products', 'product-a', '?collapse=dimentions')
+      router.onRoute('products', 'product-a', 'collapse=dimentions')
       expect(model.get('collapse')).toEqual(['dimentions'])
     })
 

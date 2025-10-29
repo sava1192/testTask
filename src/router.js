@@ -14,7 +14,7 @@ const AppRouter = Backbone.Router.extend({
   },
 
   onRoute(menu, tab, query) {
-    const params = new URLSearchParams(query)
+    const params = new URLSearchParams(query || '')
     const collapse = (params.get('collapse') || '').split(',').filter(Boolean)
 
     this.isNavigatingFromRoute = true
